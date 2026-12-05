@@ -11,11 +11,11 @@ back, with Touch 'n Go (TnG) and MAE payment handoff.
 - Hackathon rules of thumb: smallest thing that demos well; no speculative abstraction.
 
 ## Layout
-- `api/` FastAPI backend (uv, Python 3.14, Postgres)
+- `backend/` FastAPI + SQLModel backend (uv, Python 3.14, Postgres)
 - `android/` native Android app
 - `docs/` shared docs, including the exported `openapi.json`
 
-## Commands (run inside `api/`)
+## Commands (run inside `backend/`)
 ```
 uv sync
 uv run fastapi dev src/api/main.py --host 0.0.0.0   # docs at http://localhost:8000/docs
@@ -42,7 +42,7 @@ docker compose up -d                                # Postgres
 
 ## API contract
 The OpenAPI schema is the contract with the Android team. Change Pydantic models in
-`api/src/api/schemas.py` deliberately, re-export `docs/openapi.json`, and tell the
+`backend/src/api/schemas.py` deliberately, re-export `docs/openapi.json`, and tell the
 team about breaking changes.
 
 ## Scope

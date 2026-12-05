@@ -5,7 +5,7 @@ back, with Touch 'n Go (TnG) and MAE payment handoff.
 
 - **Feature freeze:** Mon 7 Dec 2026
 - **Submission:** morning of Tue 8 Dec 2026
-- **Team:** 3. Luke owns the backend (`api/`); teammates own the Android UI and payments/pitch.
+- **Team:** 3. Luke owns the backend (`backend/`); teammates own the Android UI and payments/pitch.
 
 Priority key: **P0** must demo, **P1** should have, **P2** cut first if behind.
 
@@ -65,10 +65,10 @@ Priority key: **P0** must demo, **P1** should have, **P2** cut first if behind.
 ## 2. Non-functional requirements
 - NFR-1 Money is stored and computed as **integer sen**. Never floats, including in
   intermediate maths.
-- NFR-2 Backend: FastAPI (uv, Python 3.14) with Postgres (via `docker compose`).
+- NFR-2 Backend: FastAPI + SQLModel (uv, Python 3.14) with Postgres (via `docker compose`).
 - NFR-3 Client: native Android (needed for notification-based verification).
 - NFR-4 The OpenAPI schema (`docs/openapi.json`, exported from
-  `api/src/api/schemas.py`) is the contract with the Android team. Re-export it after
+  `backend/src/api/schemas.py`) is the contract with the Android team. Re-export it after
   any contract change and tell the team about breaking changes.
 - NFR-5 Secrets live in `.env` and are never committed.
 - NFR-6 Split and balance maths have tests.
