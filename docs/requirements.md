@@ -98,3 +98,8 @@ Priority key: **P0** must demo, **P1** should have, **P2** cut first if behind.
 3. Balances show who owes whom; nets sum to zero.
 4. A friend taps **Pay**, TnG/MAE opens with the amount, they pay and tap "I've paid".
 5. The recipient taps "Confirm received"; balances update to zero.
+
+## 7. Development workflow
+- DW-1 Feature work goes on a branch named `features/<name>`, e.g. `features/settlements`.
+- DW-2 Docs-only changes need no new branch; commit them to `main`.
+- DW-3 Branch names never contain "claude" or any other agent or tool name.

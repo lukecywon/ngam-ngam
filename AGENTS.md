@@ -62,3 +62,8 @@ Do not assume either works until it has been tested on a device.
 - Keep secrets in `.env` (ignored). Never commit them.
 - Add tests for any split or balance maths.
 - Commit only when asked.
+
+## Branches
+- Feature work goes on a branch named `features/<name>`, e.g. `features/settlements`.
+- Docs-only changes need no new branch; commit them to `main`.
+- Never use "claude" (or any agent or tool name) in a branch name.
